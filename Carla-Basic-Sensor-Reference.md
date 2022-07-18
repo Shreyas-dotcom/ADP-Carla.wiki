@@ -1,9 +1,7 @@
 ADP Carla Sensor's Reference: 
 
 `
- ==============================================================================
- -- LaneInvasionSensor --------------------------------------------------------
- ==============================================================================
+LaneInvasionSensor
 
 class LaneInvasionSensor(object):
     def __init__(self, parent_actor, hud):
